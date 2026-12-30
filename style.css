@@ -1,0 +1,157 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #10101f;
+    color: white;
+}
+
+header {
+    background: #191932;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #00e5ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #24245c, #6c28a8);
+}
+
+.hero h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn, button {
+    background: #00d9ff;
+    color: #111;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+button:hover, .btn:hover {
+    background: #00a8c5;
+}
+
+.games {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.games h2 {
+    margin-bottom: 30px;
+}
+
+.game-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.game-card {
+    background: #20203d;
+    padding: 25px;
+    width: 250px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.game-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 20px #00d9ff55;
+}
+
+.emoji {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.game-card p {
+    margin: 15px 0;
+    color: #ccc;
+}
+
+.play-area {
+    text-align: center;
+    background: #191932;
+    padding: 40px 20px;
+    min-height: 220px;
+}
+
+.play-area h2 {
+    margin-bottom: 20px;
+}
+
+#game-content {
+    margin: 20px;
+}
+
+#game-content input {
+    padding: 12px;
+    width: 160px;
+    border-radius: 6px;
+    border: none;
+    margin: 10px;
+}
+
+#game-content button {
+    margin: 5px;
+}
+
+#score {
+    color: #00e5ff;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0b0b18;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+}

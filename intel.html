@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Online Gaming System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎮 GameZone</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h2>Welcome to Online Gaming World</h2>
+    <p>Play games, earn points and enjoy!</p>
+    <a href="#games" class="btn">Explore Games</a>
+</section>
+
+<section class="games" id="games">
+    <h2>Available Games</h2>
+
+    <div class="game-container">
+
+        <div class="game-card">
+            <div class="emoji">🪨</div>
+            <h3>Rock Paper Scissors</h3>
+            <p>Play against the computer.</p>
+            <button onclick="startGame('rps')">
+                Play Now
+            </button>
+        </div>
+
+        <div class="game-card">
+            <div class="emoji">🔢</div>
+            <h3>Number Guessing</h3>
+            <p>Guess the hidden number.</p>
+            <button onclick="startGame('guess')">
+                Play Now
+            </button>
+        </div>
+
+        <div class="game-card">
+            <div class="emoji">⚡</div>
+            <h3>Click Challenge</h3>
+            <p>Test your clicking speed.</p>
+            <button onclick="startGame('click')">
+                Play Now
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<section class="play-area">
+    <h2 id="game-title">Select a Game</h2>
+    <div id="game-content">
+        <p>Choose any game above to start playing!</p>
+    </div>
+    <p id="score">Total Score: 0</p>
+</section>
+
+<footer id="about">
+    <p>© 2026 GameZone | Online Gaming System</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
